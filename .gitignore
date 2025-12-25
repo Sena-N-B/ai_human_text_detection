@@ -1,22 +1,5 @@
-# Visual Studio
 .vs/
 bin/
 obj/
 
-# User-specific files
-*.user
-*.suo
-
-# Build results
-Debug/
-Release/
-semantic_abstracts.csv
-train_data.csv
-test_data.csv
-full_dataset.csv
-dataset_stats.json
-arxiv_abstracts.csv
-*.pkl
-*.csv
-__pycache__/
 
